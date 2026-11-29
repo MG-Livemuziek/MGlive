@@ -22,7 +22,7 @@
 :root{
     --accent:#6f7d86;
     --accent-light:#9aa6ad;
-    --background:#dfe5e8;
+    --background:#e3e8eb;
     --text:#2f3437;
 }
 
@@ -54,7 +54,7 @@ nav{
     top:0;
     width:100%;
     z-index:1000;
-    background:rgba(255,255,255,.96);
+    background:rgba(248,250,251,.97);
     backdrop-filter:blur(10px);
     display:flex;
     justify-content:center;
@@ -164,13 +164,19 @@ h2::after{
 }
 
 .card{
-    background:white;
+    background:#ffffff;
     border-radius:20px;
     padding:30px;
     text-align:center;
+    border:1px solid rgba(111,125,134,.15);
     box-shadow:0 8px 25px rgba(0,0,0,.06);
+    transition:.3s ease;
 }
 
+.card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 15px 35px rgba(0,0,0,.10);
+}
 .card i{
     font-size:2rem;
     color:var(--accent);
