@@ -45,6 +45,17 @@ body{
     color:var(--text);
     line-height:1.8;
 }
+h1,
+h2,
+h3,
+h4,
+h5,
+h6{
+    font-family:'Amatic SC', cursive;
+    font-weight:700;
+    letter-spacing:3px;
+    line-height:1.1;
+}
 
 nav{
     position:fixed;
@@ -98,9 +109,14 @@ header{
 }
 
 .hero h1{
-    font-size:4rem;
+    font-family:'Amatic SC', cursive;
+    font-size:clamp(4rem,8vw,7rem);
     color:var(--accent);
+    letter-spacing:5px;
+    line-height:1;
     margin-bottom:20px;
+    text-shadow:0 3px 15px rgba(0,0,0,.10);
+}
 }
 
 .hero p{
@@ -130,7 +146,7 @@ header{
 .wave{
     height:3px;
     background:#8B7355;
-}(
+}
         90deg,
         #8B7355,
         #B09B7A,
@@ -144,12 +160,23 @@ section{
 }
 
 h2{
+    font-family:'Amatic SC', cursive;
     text-align:center;
-    margin-bottom:40px;
-    color:var(--gold);
-    font-size:2.4rem;
+    margin-bottom:30px;
+    color:var(--accent);
+    font-size:clamp(2.5rem,5vw,4rem);
+    letter-spacing:3px;
+    position:relative;
 }
-
+h2::after{
+    content:"";
+    display:block;
+    width:80px;
+    height:3px;
+    background:var(--accent-light);
+    margin:10px auto 0;
+    border-radius:10px;
+}
 .section-text{
     max-width:900px;
     margin:auto;
