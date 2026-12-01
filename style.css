@@ -62,7 +62,7 @@ h1,h2,h3{
 
 h2{
     text-align:center;
-    font-size:clamp(2.5rem,5vw,4rem);
+    font-size:clamp(1.5rem,5vw,4rem);
     margin-bottom:25px;
     letter-spacing:1px;
 }
