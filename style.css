@@ -123,9 +123,10 @@ header{
 
 .hero-image{
     width:100%;
-    height:500px;
+    height:700px;
     object-fit:cover;
-    object-position:center top;
+    object-position:center center;
+    display:block;
    
 }
 
