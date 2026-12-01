@@ -54,7 +54,7 @@ h1,h2,h3{
 }
 
 .hero h1{
-    font-size:clamp(4rem,8vw,7rem);
+    font-size:clamp(3rem,8vw,7rem);
     line-height:1;
     letter-spacing:3px;
     margin-bottom:20px;
