@@ -2,8 +2,29 @@
    MG MUSIC SESSIONS
    Gedeelde stijl voor alle pagina's
    ========================= */
-
 :root{
+    /* Motown Gold */
+    --accent:#C9A44D;
+    --accent-light:#DDB968;
+
+    /* Donkere basis */
+    --background:#121212;
+    --card:#1D1D1D;
+
+    /* Tekst */
+    --text:#F5F1E8;
+
+    /* Secties */
+    --footer:#0A0A0A;
+    --contact:#181818;
+
+    /* Accenten */
+    --hover:#8B2E2E;
+
+    /* Borders */
+    --border:#3A3A3A;
+}
+:root{/*
     --accent:#c8a46b;
     --accent-light:#dfc28f;
     --background:#f1ede6;
@@ -14,7 +35,7 @@
     --hover:#566169;
    /*--contact:#cfd7db;
     
-}
+}*/
 
 /* =========================
    BASIS
@@ -53,6 +74,8 @@ a{
 h1,h2,h3{
     font-family:'Fredoka',sans-serif;
     color:var(--accent);
+   text-shadow:
+        2px 2px 4px rgba(0,0,0,.4);
 }
 
 .hero h1{
@@ -86,8 +109,22 @@ h2::after{
 /* =========================
    NAVIGATIE
    ========================= */
-
 nav{
+    background:rgba(18,18,18,.95);
+    backdrop-filter:blur(10px);
+    box-shadow:0 2px 15px rgba(0,0,0,.3);
+}
+
+nav a{
+    color:#F5F1E8;
+}
+
+nav a:hover{
+    color:var(--accent);
+}
+
+   
+nav{/*
     position:fixed;
     top:0;
     width:100%;
@@ -113,7 +150,7 @@ nav a{
 
 nav a:hover{
     color:var(--accent);
-}
+}*/
 
 /* =========================
    HEADER
@@ -142,6 +179,7 @@ header{
 .hero p{
     font-size:1.15rem;
     margin-bottom:25px;
+
 }
 
 /* =========================
@@ -152,7 +190,8 @@ header{
     display:inline-block;
     padding:14px 28px;
     background:var(--accent);
-    color:#fff;
+    /*color:#fff;*/
+       color:#121212;
     text-decoration:none;
     border-radius:50px;
     font-weight:600;
@@ -160,7 +199,9 @@ header{
 }
 
 .btn:hover{
-    background:var(--hover);
+    /*background:var(--hover);*/
+   background:#8B2E2E;
+    color:white;
 }
 
 /* =========================
@@ -349,10 +390,14 @@ footer{
         font-size:3.5rem;
         line-height:1.05;
         letter-spacing:2px;
+           color:#C9A44D;
+
     }
 
     .hero p{
         font-size:1rem;
+           color:#E6DED0;
+
     }
 
     .hero-image{
