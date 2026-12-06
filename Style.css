@@ -59,14 +59,12 @@ a{
 /* =========================
    KOPPEN
    ========================= */
-h1,h2,h3{
-    font-family:'Fredoka', serif;
-}
 
-/*h1,h2,h3{
+
+h1,h2,h3{
     font-family:'Fredoka',sans-serif;
     color:var(--accent);
-}*/
+}
 
 .hero h1{
     font-size:clamp(2rem,8vw,7rem);
