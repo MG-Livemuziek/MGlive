@@ -322,67 +322,108 @@ footer{
     color:#555;
 }
 
-@media(max-width:768px){
+@media (max-width:768px){
 
-.hero-image{
-    max-height:280px;
-    object-fit:cover;
+    nav{
+        justify-content:space-around;
+        gap:8px;
+        padding:10px 5px;
+    }
+
+    nav a{
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+        gap:3px;
+        font-size:0.8rem;
+        text-align:center;
+        line-height:1.1;
+    }
+
+    nav a i{
+        font-size:1rem;
+    }
+
+    header{
+        padding-top:70px;
+    }
+
+    .hero-image{
+        max-height:280px;
+        object-fit:cover;
+    }
+
+    .hero h1{
+        font-family:'Monoton', cursive;
+        font-size:2.4rem;
+        letter-spacing:1px;
+        line-height:1.1;
+    }
+
+    .hero p{
+        font-size:1rem;
+        padding:0 10px;
+    }
+
+    .btn{
+        display:block;
+        width:100%;
+        max-width:280px;
+        margin:12px auto;
+    }
+
+    section{
+        padding:45px 20px;
+    }
+
+    h2{
+        font-family:'Poppins',sans-serif;
+        font-size:1.8rem;
+        font-weight:700;
+        letter-spacing:.5px;
+    }
+
+    h3,
+    h4,
+    h5,
+    h6{
+        font-family:'Poppins',sans-serif;
+        font-weight:600;
+        letter-spacing:.5px;
+    }
+
+    .card h3{
+        font-size:1.4rem;
+    }
+
+    .cards{
+        grid-template-columns:1fr;
+    }
+
+    .gallery{
+        grid-template-columns:1fr;
+    }
+
+    .gallery img{
+        height:auto;
+    }
+
+    .socials{
+        gap:12px;
+    }
+
+    .socials a{
+        width:50px;
+        height:50px;
+        font-size:22px;
+    }
+
+    footer{
+        padding:25px 15px;
+        font-size:.9rem;
+    }
 }
 
-.hero h1{
-    font-size:2rem;
-}
-
-.hero p{
-    font-size:1rem;
-}
-
-.btn{
-    display:block;
-    width:100%;
-    max-width:280px;
-    margin:12px auto;
-}
-
-.cards{
-    grid-template-columns:1fr;
-}
-
-.gallery{
-    grid-template-columns:1fr;
-}
-
-.gallery img{
-    height:auto;
-}
-/* Titels mobiel mooier maken */
-
-.hero h1{
-    font-family:'Monoton', cursive;
-    font-size:3.2rem;
-    letter-spacing:2px;
-}
-
-h2{
-    font-family:'Poppins',sans-serif;
-    font-size:2rem;
-    font-weight:700;
-    letter-spacing:0.5px;
-}
-
-h3,
-h4,
-h5,
-h6{
-    font-family:'Poppins',sans-serif;
-    font-weight:600;
-    letter-spacing:0.5px;
-}
-
-h2::after{
-    width:60px;
-    height:2px;
-}
 
 }
 
