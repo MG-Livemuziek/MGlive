@@ -67,7 +67,9 @@ h1,h2,h3{
 }
 
 .hero h1{
-    font-size:clamp(2rem,8vw,7rem);
+    /*font-size:clamp(2rem,8vw,7rem);*/
+       font-size:clamp(2.2rem, 6vw, 4.5rem);
+
     line-height:1;
     letter-spacing:3px;
     margin-bottom:20px;
@@ -422,7 +424,7 @@ footer{
     }
 
     h2{
-        font-size:2rem;
+        font-size:1,5rem;
     }
 
     .section-text{
@@ -438,7 +440,7 @@ footer{
     }
 
     .card h3{
-        font-size:1.5rem;
+        font-size:1.3rem;
     }
 
     .btn{
