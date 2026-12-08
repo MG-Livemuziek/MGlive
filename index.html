@@ -32,7 +32,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
     --text:#2e2e2e;
 }
 
-{
+*{
     margin:0;
     padding:0;
     box-sizing:border-box;
@@ -126,10 +126,6 @@ header{
         0 0 5px rgba(212,176,122,.3),
         0 0 15px rgba(212,176,122,.2);
 }
-
-
-}
-
 
 .hero p{
     font-size:1.15rem;
@@ -237,7 +233,8 @@ h2::after{
 
 .card:hover i{
     transform:scale(1.15) rotate(-5deg);
-
+}
+    
 /* Kaarttitels */
 .card h3{
     color:var(--accent);
@@ -353,10 +350,11 @@ footer{
 @media (max-width:768px){
 
     nav{
-        justify-content:space-around;
-        gap:8px;
-        padding:10px 5px;
-    }
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:8px;
+    padding:10px 5px;
+}
 
     nav a{
         display:flex;
@@ -373,7 +371,7 @@ footer{
     }
 
     header{
-        padding-top:70px;
+        padding-top:120px;
     }
 
     .hero-image{
@@ -425,8 +423,14 @@ footer{
     }
 
     .cards{
-        grid-template-columns:1fr;
-    }
+    grid-template-columns:1fr;
+    gap:15px;
+}
+
+.card{
+    padding:20px;
+}
+    
 
     .gallery{
         grid-template-columns:1fr;
@@ -450,8 +454,6 @@ footer{
         padding:25px 15px;
         font-size:.9rem;
     }
-}
-
 
 }
 
