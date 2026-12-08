@@ -68,7 +68,7 @@ h1,h2,h3{
 
 .hero h1{
     /*font-size:clamp(2rem,8vw,7rem);*/
-       font-size:clamp(2rem, 6vw, 4.5rem);
+       font-size:clamp(1.8rem, 5vw, 4rem);
 
     line-height:1;
     letter-spacing:3px;
@@ -83,7 +83,7 @@ h1,h2,h3{
 
 h2{
     text-align:center;
-    font-size:clamp(1.5rem,5vw,4rem);
+    font-size:clamp(1.3rem,4vw,3rem);
     margin-bottom:25px;
     letter-spacing:1px;
 }
@@ -98,7 +98,7 @@ h2::after{
 }
 
 .card h3{
-    font-size:2rem;
+    font-size:1.6rem;
     margin-bottom:10px;
 }
 
@@ -406,7 +406,7 @@ footer{
     }
 
     .hero h1{
-        font-size:3.5rem;
+        font-size:2.8rem;
         line-height:1.05;
         letter-spacing:2px;
     }
@@ -424,7 +424,7 @@ footer{
     }
 
     h2{
-        font-size:1,5rem;
+        font-size:1.3rem;
     }
 
     .section-text{
