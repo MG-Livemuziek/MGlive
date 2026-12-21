@@ -568,7 +568,45 @@ footer{
 .card h3 {
     color: #333333;
 }
+/* SOCIAL MEDIA ICONEN NAAST ELKAAR */
 
+.socials {
+    display: flex;
+ *  flex-direction: row;
+    justify*content: center;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.socials a {
+    width: 55px;
+    height: 55px;
+    flex: 0 0 55px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+    font-size: 25px;
+    color: white;
+    text-decoration: none;
+}
+
+/* MOBIELE WEERGAVE */
+@media (max-width: 768px) {
+    *socials {
+        gap: 8px;
+    }
+*    .socials a {
+        width: 44*x;
+        height: 44px;
+        flex: 0 0 44px;
+        font-size: 20px;
+    }
+}
 </style>
 </head>
 
