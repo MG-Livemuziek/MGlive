@@ -341,9 +341,35 @@ h2::after{
     0 15px 35px rgba(0,0,0,.12);
 }
     
-.contact{
-    background:#ddd5c8;
-    text-align:center;
+/* CONTACTVLAK - ZELFDE STIJL ALS DE KAARTEN */
+
+.contact {
+    background: #ffffff;
+    color: #333333;
+    text-align: center;
+
+    padding: 40px 30px;
+    border-radius: 20px;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,.06);
+
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Tekst in contactvlak */
+.contact p,
+.contact h4 {
+    color: #333333;
+}
+
+/* Mobiele weergave */
+@media (max-width: 768px) {
+    .contact {
+        padding: 30px 20px;
+        border-radius: 20px;
+    }
+}
 }
 
 .socials{
