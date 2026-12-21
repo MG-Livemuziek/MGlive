@@ -372,25 +372,45 @@ h2::after{
 }
 }
 
-.socials{
-    display:flex;
-    justify-content:center;
-    gap:20px;
-    flex-wrap:wrap;
-    margin-top:30px;
+/* SOCIAL MEDIA ICONEN NAAST ELKAAR */
+
+.socials {
+    display: flex;
+ *  flex-direction: row;
+    justify*content: center;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 15px;
+    margin-top: 30px;
 }
 
-.socials a{
-    width:60px;
-    height:60px;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    border-radius:50%;
-    font-size:28px;
-    color:white;
-    text-decoration:none;
+.socials a {
+    width: 55px;
+    height: 55px;
+    flex: 0 0 55px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+    font-size: 25px;
+    color: white;
+    text-decoration: none;
 }
+
+/* MOBIELE WEERGAVE */
+@media (max-width: 768px) {
+    *socials {
+        gap: 8px;
+    }
+*    .socials a {
+        width: 44*x;
+        height: 44px;
+        flex: 0 0 44px;
+        font-size: 20px;
+    }
+
 
 .facebook{
     background:#1877f2;
