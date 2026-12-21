@@ -47,9 +47,20 @@ body{
     line-height:1.8;
 }
 
-img{
-    max-width:100%;
-    display:block;
+/* =========================
+   AFBEELDINGEN BESCHERMEN
+   ========================= */
+
+img {
+    max-width: 100%;
+    display: block;
+
+    /* Selecteren voorkomen */
+    -webkit-user-select: none;
+    user-select: none;
+
+    /* Slepen voorkomen */
+    -webkit-user-drag: none;
 }
 
 a{
